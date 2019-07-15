@@ -6,7 +6,7 @@ Checklist for reviewing pull requests into Development:
 * Load on a different machine
 * Document (ctrl-shift-d)
 * Clean and Rebuild
-* Check Package
+* Check Package (ctlr-shift-e)
 * pkgdown::build_site()
 * Check documentation
 * Review changes on GitHub
