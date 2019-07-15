@@ -4,8 +4,8 @@ We are following the [master-develop](http://nvie.com/posts/a-successful-git-bra
 
 Checklist for reviewing pull requests into Development:
 * Load on a different machine
-* Clean and Rebuild
 * Document (ctrl-shift-d)
+* Clean and Rebuild
 * Check Package
 * pkgdown::build_site()
 * Check documentation
